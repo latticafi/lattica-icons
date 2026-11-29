@@ -158,3 +158,4 @@ git push origin vX.Y.Z
 
 Only a matching `v*` tag publishes to GitHub Packages. Figma sync and manual
 workflow runs cannot publish.
+
